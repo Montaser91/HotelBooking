@@ -2,7 +2,7 @@ import React from 'react'
 
 import SideNavbar from '../../components/dashboard/SideNavbar'
 import { Outlet } from 'react-router-dom'
-import Navbar from '../../components/NavBar'
+import Navbar from '../../components/Navbar'
 
 const Layout=()=> {
   return (
